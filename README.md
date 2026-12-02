@@ -14,4 +14,6 @@ I’m a builder of quiet things.<br>A computer science student by degree, more o
 
 [![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=Herceg-Samuel&theme=0)](https://git-wrapped.com/profiles/Herceg-Samuel)
 
+[![@Herceg-Samuel's GitHub Wrapped 2026](https://git-wrapped.com/api/github/wrapped-card?username=Herceg-Samuel&theme=0)](https://git-wrapped.com/2026/Herceg-Samuel)
+
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
